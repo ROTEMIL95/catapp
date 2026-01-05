@@ -1,0 +1,37 @@
+name: cat_breeds
+description: A Flutter MVVM app demonstrating cat breeds with Provider state management
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+
+  # Networking
+  http: ^1.1.0
+
+  # Image Caching
+  cached_network_image: ^3.3.0
+
+  # URL Launcher (for Wikipedia links)
+  url_launcher: ^6.2.0
+
+  # Google Fonts for modern typography
+  google_fonts: ^6.1.0
+
+  # Shimmer effect for loading states
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
